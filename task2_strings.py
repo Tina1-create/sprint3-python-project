@@ -1,12 +1,10 @@
-total_games = len(video_game_sales)
-print(total_games)
+messy_names = ['  Wii Sports  ', 'TETRIS', '  mario kart WII']
 
-count = 0
-for game in video_game_sales:
-    count = count + game[GLOBAL_SALES]
-avg_global_sales = count / total_games
-print(f"Avg_global_sales: {avg_global_sales}")
+game_name = video_game_sales[4][NAME]
+print(game_name[0:7])
 
-top_game_sales = video_game_sales[0][GLOBAL_SALES]
-top_game_share = top_game_sales / count * 100
-print(f" Top_game_share: {top_game_share}")
+for name in messy_names:
+    print(name.strip().lower())
+
+game = video_game_sales[0]
+print(f"#1 Best Seller: {game[NAME]} ({game[YEAR]}) - ${game[GLOBAL_SALES]}M global sales")
