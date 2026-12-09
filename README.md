@@ -1,2 +1,5 @@
-# sprint3-python-project
-Sprint 3 Python Foundations — Video Game Sales Analysis
+# Video Game Sales Analysis
+
+An analysis of the top video games using Python.
+
+Data source: VGChartz video game sales dataset.
